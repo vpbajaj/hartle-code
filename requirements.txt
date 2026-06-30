@@ -1,0 +1,11 @@
+numpy
+scipy
+sympy==1.14.0     # pinned: symbolic-equality results can shift across releases
+matplotlib
+pytest
+
+# Notebooks (teaching layer)
+jupyterlab
+ipywidgets        # interactive sliders (e.g. the boost/causal explorers in hartle_04_sr)
+plotly            # interactive 3-D geometry figures (notebooks/spacetime_viz.py)
+kaleido           # optional: static PNG export of plotly figures
